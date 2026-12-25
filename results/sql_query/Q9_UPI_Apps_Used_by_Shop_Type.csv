@@ -1,0 +1,21 @@
+shop_type,app_used,total_count
+Clothing,PhonePe,5
+Clothing,Paytm,4
+Clothing,Google Pay,3
+Food / Restaurant,Google Pay,2
+Food / Restaurant,PhonePe,1
+Grocery,PhonePe,5
+Grocery,Not a UPI user,4
+Grocery,Google Pay,3
+Grocery,Paytm,2
+Other,Google Pay,10
+Other,PhonePe,9
+Other,Paytm,7
+Other,BHIM,3
+Other,Not a UPI user,1
+Pharmacy,PhonePe,5
+Pharmacy,Paytm,4
+Pharmacy,Google Pay,3
+Stationery,Google Pay,3
+Stationery,PhonePe,2
+Stationery,Paytm,2
