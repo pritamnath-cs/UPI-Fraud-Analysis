@@ -16,6 +16,10 @@ A survey-based data analysis of how 65 shop owners in Silchar, Assam use UPI, an
 
 **Takeaway:** UPI is widely accepted, but fraud awareness and knowledge of how to get help are low.
 
+## Dashboard
+
+![UPI fraud analysis dashboard](results/Fraud_analysis_dashboard.png)
+
 ## Method
 
 1. Collected responses in person using a 20-question paper questionnaire.
