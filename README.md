@@ -35,7 +35,7 @@ A survey-based data analysis of how 65 shop owners in Silchar, Assam use UPI, an
 
 ## Report
 
-[Read the full analysis](reports/UPI_Fraud_Awareness_Analysis.pdf)
+[Read the full analysis](results/UPI_Fraud_Awareness_Analysis.pdf)
 
 ## Limitations
 
